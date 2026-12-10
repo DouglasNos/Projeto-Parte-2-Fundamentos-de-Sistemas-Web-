@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8">
+  <style>
+    form 
+    {
+      font-weight: bold;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    div 
+    {
+      background-color: antiquewhite;
+    }
+    .class_input_name 
+    {
+      width: 300px;
+    }
+    .class_botao_enviar 
+    {
+      width: 100px;
+      height: 30px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+<title>Ficha Cadastral</title>
+</head> 
+<body>
+  <div>
+    <form action="https://formsubmit.co/petshop@gmail.com" method="POST">
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label>Nome:</label>
+        <input type="text" name="Nome" placeholder="Nome completo" class="class_input_name" tabindex="0" required >
+        <br><br>
+        <label>CPF:</label>
+        <input type="text" name="CPF" placeholder="Digite o CPF" pattern="[0-9]{11}" tabindex="0" required>
+        <label>Data de Nascimento:</label>
+        <input type="text" name="Nascimento" placeholder="DDMMAAAA" pattern="[0-9]{8}" tabindex="0" required>
+        <label>Masculino</label>
+        <input type="radio" value="masculino" tabindex="0">
+        <label>Feminino</label>
+        <input type="radio" value="feminino" tabindex="0">
+        <br><br>
+        <label>Estado Civil:</label>
+        <select name="EstadoCivil">
+          <option value="solteiro">Solteiro(a)</option>
+          <option value="casado">Casado(a)</option>
+          <option value="divorciado">Divorciado(a)</option>
+          <option value="viuvo">Viuvo(a)</option>
+          <option value="união estável">União Estável</option>
+          <option value="outro">Outros</option>
+        </select>
+        <label>Informe o seu telefone celular:</label>
+        <input type="tel" name="fone" placeholder="dddXXXXXXXX" pattern="[0-9]{10}" tabindex="0" required><br><br>       
+      </fieldset>
+      <br>
+      <fieldset>
+        <legend>Endereço</legend>
+        <label>Logradouro:</label>
+        <input type="text" name="logradouro" placeholder="Nome da rua" class="class_input" tabindex="0" required>
+        <label>Número:</label>
+        <input type="text" name="numero" placeholder="Número" tabindex="0" required>
+        <label>Complemento:</label>
+        <input type="text" name="complemento" placeholder="Apto, Bloco, Prédio" tabindex="0">
+        <br>
+        <br>
+        <label>Estado:</label>
+        <select name="estado">
+          <option value="AC">Acre</option>
+          <option value="AL">Alagoas</option>
+          <option value="AP">Amapá</option>
+          <option value="AM">Amazonas</option>
+          <option value="BA">Bahia</option>
+          <option value="DF">Distrito Federal</option>
+          <option value="GO">Goias</option>
+          <option value="MA">Maranhão</option>
+          <option value="MT">Mato Grosso</option>
+          <option value="MS">Mato Grosso do Sul</option>
+          <option value="MG">Minas Gerais</option>
+          <option value="PA">Pará</option>
+          <option value="PR">Paraná</option>
+          <option value="PE">Pernambuco</option>
+          <option value="PI">Piauí</option>
+          <option value="RR">Roraima</option>
+          <option value="RO">Rondônia</option>
+          <option value="RJ">Rio de Janeiro</option>
+          <option value="RN">Rio Grande do Norte</option>
+          <option value="RS">Rio Grande do Sul</option>
+          <option value="SC">Santa Catarina</option>
+          <option value="SP">São Paulo</option>
+          <option value="SE">Sergie</option>
+          <option value="TO">Tocantins</option>
+        </select>
+        <label>Cidade:</label>
+        <input type="text" name="cidade" placeholder="Informe a cidade" tabindex="0" required>
+      </fieldset><br>
+      <fieldset>
+        <legend>Dados do Pet</legend>
+        <label>Nome do pet:</label>
+        <input type="text" name="nomepet" placeholder="Nome do pet" tabindex="0" required>
+        <label>Raça:</label>
+        <input type="text" name="raça" placeholder="Informe a raça" tabindex="0" required>
+        <label>Data de nascimento:</label>
+        <input type="text" name="nascimento_pet" placeholder="DDMMAAAA" pattern="[0-9]{8}" tabindex="0" required>
+        <label>Sexo:</label>
+        <select name="sexopet">
+          <option value="pet_macho">Macho</option>
+          <option value="pet_femea">Fêmea</option>
+        </select>
+      </fieldset>
+      <br><br>
+      <center>
+      <label>Envio dos dados cadastrais</label>
+      <input class="class_botao_enviar" type="submit">
+      </center>
+      <br><br>
+    </form>
+  </div>
+</body>
+</html>

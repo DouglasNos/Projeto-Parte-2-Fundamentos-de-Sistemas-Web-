@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8">
+  <style>
+    form 
+    {
+      font-weight: bold;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    div 
+    {
+      background-color: antiquewhite;
+    }
+    .class_input_name 
+    {
+      width: 300px;
+    }
+    .class_botao_enviar 
+    {
+      width: 100px;
+      height: 30px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+<title>Agendamento</title>
+</head> 
+<body>
+  <div>
+    <form action=https://formsubmit.co/petshop@gmail.com method="POST">
+      
+      <fieldset>
+        <legend>Agendamento</legend>
+        <label>Nome do seu pet:</label>
+        <input type="text" tabindex="0"/>
+        <input type="reset" value="Apagar"/>
+        <br></br>
+        <label>Escolha o serviço:</label>
+        <br><br>
+        <label>Banho</label>
+        <input type="radio" value="banho" tabindex="0"/>
+        <input type="reset" value="Apagar"/>
+        <label>Tosa</label>
+        <input type="radio" value="tosa" tabindex="0"/> 
+        <input type="reset" value="Apagar"/>
+        <br><br>
+        <label>Escolha a forma de pagamento:</label>
+        <br><br>
+        <label>Dinheiro</label>
+        <input type="radio" value="dinheiro" tabindex="0"/>
+        <input type="reset" value="Apagar"/>
+        <label>Cartão</label>
+        <input type="radio" value="cartão" tabindex="0"/> 
+        <input type="reset" value="Apagar"/>
+        <br><br>
+        <label>Escolha uma data e horário para a busca do pet:</label>
+        <input type="datetime-local" name="agenda" tabindex="0"/> 
+      </fieldset>
+      <br><br>
+      <center>
+      <label>Agendamento</label>
+      <input class="class_botao_enviar" type="submit">
+      </center>
+      <br><br>
+    </form>
+  </div>
+</body>
+</html>

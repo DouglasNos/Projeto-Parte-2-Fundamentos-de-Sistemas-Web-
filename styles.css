@@ -1,0 +1,108 @@
+head {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: rgb(249, 227, 190);
+}  
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: rgb(249, 227, 190);
+  text-align: justify;
+}
+
+#produtos {
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  margin: 20px;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: rgb(249, 227, 190);
+  text-align: justify;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  gap: 0.5rem;
+  border-bottom: solid 1px #aaa;
+  background-color: #eee;
+}
+
+main {
+  padding: 1rem;
+}
+
+.slider{
+  margin: 0 auto;
+  width: 800px;
+  height: 400px;
+  overflow: hidden;
+}
+
+.slides{
+  width: 400px;
+  height: 400px;
+  display: flex;
+  gap: 200px
+}
+
+.slides input{
+  display: none;
+}
+
+.slide {
+  width: 150%;
+  position: relative;
+}
+
+.slide img {
+  width: 400xp;
+}
+
+.manual-navigation{
+  position: absolute;
+  width: 800px;
+  margin-top: -40px;
+  display: flex;
+  justify-content: center;
+}
+
+.manual-btn{
+  border: 2px solid #eee;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 2s;
+}
+
+.manual-btn:not(:last-child){
+  margin-right: 40px;
+}
+
+.manual-btn:hover{
+  background-color: #eee;
+}
+
+#radio1:checked ~ .first {
+  margin-left: 50%;
+}
+
+#radio2:checked ~ .first {
+  margin-left: -100%;
+}
+
+#radio3:checked ~ .first {
+  margin-left: -250%;
+}
+
+
+
